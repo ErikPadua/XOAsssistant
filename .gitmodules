@@ -1,0 +1,12 @@
+[submodule "gateway"]
+	path = gateway
+	url = git@github.com:ErikPadua/XOAssistantGateway.git
+[submodule "llamafile-runtime"]
+	path = llamafile-runtime
+	url = git@github.com:ErikPadua/llamafile-runtime.git
+[submodule "xoassistant-api"]
+	path = xoassistant-api
+	url = git@github.com:ErikPadua/XOAssistantAPI.git
+[submodule "rust-da-velha"]
+	path = rust-da-velha
+	url = git@github.com:kaioleandro/rust-da-velha-p2p.git
