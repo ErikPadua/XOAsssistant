@@ -10,3 +10,6 @@
 [submodule "rust-da-velha"]
 	path = rust-da-velha
 	url = git@github.com:kaioleandro/rust-da-velha-p2p.git
+[submodule "load-balancer"]
+	path = load-balancer
+	url = git@github.com:FilipeAndrade404/rust-da-velha-p2p.git
